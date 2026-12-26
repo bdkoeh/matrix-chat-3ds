@@ -1,0 +1,13 @@
+build/
+*.3dsx
+*.smdh
+*.elf
+*.cia
+*.lst
+*.map
+lib/
+crypto/target/
+lib/
+core/target/
+*.local.json
+tools/bin/

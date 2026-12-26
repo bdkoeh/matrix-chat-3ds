@@ -1,0 +1,7 @@
+{
+  "homeserver": "http://192.0.2.10:8008",
+  "accounts": [
+    {"user": "tester", "password": "choose-a-password"},
+    {"user": "friend", "password": "choose-another-password"}
+  ]
+}
