@@ -78,7 +78,8 @@ Built with [devkitPro](https://devkitpro.org) (libctru, citro2d, citro3d),
 [vodozemac](https://github.com/matrix-org/vodozemac), libcurl, mbedTLS and jansson.
 `romfs/cacert.pem` is the Mozilla CA bundle as published by the curl project (MPL 2.0).
 
-Licensed under the Apache License 2.0; see [LICENSE](LICENSE).
+Licensed under the MIT License; see [LICENSE](LICENSE). The libraries it is built with keep
+their own licences.
 
 This is an independent hobby project. It is not affiliated with or endorsed by Nintendo or
 The Matrix.org Foundation. "Matrix" is a trademark of The Matrix.org Foundation C.I.C.
